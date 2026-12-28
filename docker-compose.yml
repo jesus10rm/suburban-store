@@ -1,0 +1,35 @@
+# Local demo only. The passwords below are throwaway values for your own machine.
+services:
+  db:
+    image: mariadb:11.4
+    environment:
+      MARIADB_ROOT_PASSWORD: local-root-only
+      MARIADB_DATABASE: suburban
+      MARIADB_USER: suburban
+      MARIADB_PASSWORD: local-demo-only
+    volumes:
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      retries: 30
+
+  store:
+    build: ./tienda-java
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment: &db
+      DB_HOST: db
+      DB_PASSWORD: local-demo-only
+    depends_on:
+      db:
+        condition: service_healthy
+
+  admin:
+    build: ./admin-php
+    ports:
+      - "127.0.0.1:8000:80"
+    environment: *db
+    depends_on:
+      db:
+        condition: service_healthy

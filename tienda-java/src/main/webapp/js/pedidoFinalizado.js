@@ -1,0 +1,1 @@
+localStorage.removeItem("mi-carrito-almacenado");
