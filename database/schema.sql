@@ -113,11 +113,11 @@ INSERT INTO `productos` (`codigo`, `nombre`, `descripcion`, `precio`, `existenci
 	(23, 'Koenigsegg Jesko', 'Máxima ingeniería sueca y velocidad.', 3200000.00, 1, 'https://cdna.artstation.com/p/assets/images/images/029/745/148/large/christer-stormark-1.jpg?1598561121', 4),
 	(24, 'Bugatti Chiron', 'W16 y más de 1500CV de lujo extremo.', 2500000.00, 1, 'https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2023/02/20/bugatti-chiron-profilee.jpeg', 4),
 	(25, 'Ducati Panigale V4 R', 'Máxima potencia en circuito y carretera.', 45000.00, 6, 'https://images.unsplash.com/photo-1698695067900-2bcfca3d2071?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8ZHVjYXRpJTIwcGFuaWdhbGUlMjB2NHxlbnwwfHwwfHx8MA%3D%3D', 5),
-	(26, 'Yamaha R1M', 'Precisión japonesa y control electrónico.', 35000.00, 4, 'https://www.motorbikemag.es/wp-content/uploads/2021/05/Yamaha-R7-2024-7-760x428.jpg', 5),
+	(26, 'Yamaha R1M', 'Precisión japonesa y control electrónico.', 35000.00, 4, 'https://commons.wikimedia.org/wiki/Special:FilePath/2015%20Yamaha%20YZF-R1M.JPG?width=960', 5),
 	(27, 'Kawasaki Ninja H2R', 'Potencia sobrealimentada sin igual.', 55000.00, 2, 'https://i.pinimg.com/736x/92/bd/99/92bd99ebb649e2dee0e65d7b1fcc014c.jpg', 5),
 	(28, 'BMW S1000RR', 'Rendimiento alemán y diseño futurista.', 30000.00, 5, 'https://i.redd.it/l63opchnrbe81.jpg', 5),
-	(29, 'Aprilia RSV4 Factory', 'Motor V4 y tecnología de competición.', 33000.00, 3, 'https://www.motorbikemag.es/wp-content/uploads/2020/11/Aprilia-RS-660-2021-prueba-4-760x507.jpg', 5),
-	(30, 'Honda CBR1000RR-R Fireblade', 'Precisión extrema en pista y calle.', 32000.00, 4, 'https://www.motorbikemag.es/wp-content/uploads/2023/11/Honda-CBR650R-2024-11-760x507.jpg', 5);
+	(29, 'Aprilia RSV4 Factory', 'Motor V4 y tecnología de competición.', 33000.00, 3, 'https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Aprilia%20RSV4.jpg?width=960', 5),
+	(30, 'Honda CBR1000RR-R Fireblade', 'Precisión extrema en pista y calle.', 32000.00, 4, 'https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Honda%20CBR1000RR-R%20Fireblade%20SP.jpg?width=960', 5);
 
 -- Volcando estructura para tabla suburban.usuarios
 DROP TABLE IF EXISTS `usuarios`;

@@ -148,6 +148,9 @@ These product photos come from Wikimedia Commons. Author and licence are listed 
 - BMW X4 M40i: [BMW X4 M (G02) FL 1X7A0310.jpg](https://commons.wikimedia.org/wiki/File:BMW_X4_M_%28G02%29_FL_1X7A0310.jpg)
 - Aston Martin DBX707: [Aston Martin DBX707 AMR23 Edition IMG 0007.jpg](https://commons.wikimedia.org/wiki/File:Aston_Martin_DBX707_AMR23_Edition_IMG_0007.jpg)
 - Ferrari 488 Spider: [Ferrari 488 Spider 7.jpg](https://commons.wikimedia.org/wiki/File:Ferrari_488_Spider_7.jpg)
+- Yamaha R1M: [2015 Yamaha YZF-R1M.JPG](https://commons.wikimedia.org/wiki/File:2015_Yamaha_YZF-R1M.JPG), Dennis Bratland, CC BY-SA 4.0
+- Aprilia RSV4: [2024 Aprilia RSV4.jpg](https://commons.wikimedia.org/wiki/File:2024_Aprilia_RSV4.jpg), Calreyn88, CC0
+- Honda CBR1000RR-R Fireblade: [2024 Honda CBR1000RR-R Fireblade SP.jpg](https://commons.wikimedia.org/wiki/File:2024_Honda_CBR1000RR-R_Fireblade_SP.jpg), Chanokchon, CC BY-SA 4.0
 
 ## Project structure
 

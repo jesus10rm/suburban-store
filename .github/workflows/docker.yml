@@ -1,0 +1,42 @@
+name: Docker
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build and start the stack
+        run: docker compose up --build --detach --wait
+
+      - name: Store lists products from the database
+        run: |
+          curl --fail --silent --show-error --retry 30 --retry-delay 2 --retry-all-errors \
+            "http://localhost:8080/suburban-store/productos.jsp?categoria=5" -o store.html
+          grep -q "Yamaha R1M" store.html
+
+      - name: Admin panel accepts the demo login
+        run: |
+          # Public throwaway account from database/schema.sql, local demo only.
+          curl --fail --silent --show-error --retry 30 --retry-delay 2 --retry-all-errors \
+            --dump-header headers.txt --output /dev/null \
+            --data "p_usuario=admin&p_clave=demo-admin-2025" \
+            http://localhost:8000/control/Login.php
+          grep -qi "^location: Panel.php" headers.txt
+
+      - name: Show container logs
+        if: failure()
+        run: docker compose logs
+
+      - name: Stop the stack
+        if: always()
+        run: docker compose down --volumes
